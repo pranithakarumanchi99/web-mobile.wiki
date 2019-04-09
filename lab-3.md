@@ -1,8 +1,8 @@
  #Lab 3
 
-### Sushma Sri (ID: 27) ,
-* Pranitha Saroj Karumanchi (ID: 10) , 
-* vikas narravula (ID: 08)  
+### Sushma Sri (ID: 27) 
+### Pranitha Saroj Karumanchi (ID: 10) , 
+### Vikas narravula (ID: 08)  
 
 
 Task 1

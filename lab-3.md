@@ -1,4 +1,4 @@
- #Lab 3
+# Lab 3
 
 ### Sushma Sri (ID: 27) 
 ### Pranitha Saroj Karumanchi (ID: 10) , 

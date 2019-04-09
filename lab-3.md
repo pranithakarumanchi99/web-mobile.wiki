@@ -50,7 +50,7 @@ LOGIN AND REGISTRATION PAGES ARE CREATED BY ENABLING SIGN IN AUTHENTICATION.
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/raw/master/lab%202/documentation/7.png)
 
 
-![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/raw/master/lab%202/documentation/Screenshot_20181012-192848.png)
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/raw/master/lab%202/documentation/Screenshot_20181012-192848.png)![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/raw/master/lab%202/documentation/Screenshot_20181012-192848.png)
 
 
 
